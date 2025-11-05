@@ -1,0 +1,10 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/add/add"
+  ],
+  "window": {
+    "navigationBarTitleText": "瑜伽馆预约系统",
+    "backgroundTextStyle": "light"
+  }
+}
